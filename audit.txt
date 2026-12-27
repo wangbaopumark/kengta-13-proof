@@ -1,0 +1,6 @@
+cut 14,70,106,123 H=821 A=17 D=13 Q=2 P=4 B=3
+cut 14,84,106,123 H=821 A=17 D=13 Q=2 P=4 B=3
+14 rooms and shared entrances OK
+All local combat charges OK
+Original replay checked against all 363 commands. 1071 - 1058 = 13
+Original replay checked against all 331 commands. 1071 - 1058 = 13

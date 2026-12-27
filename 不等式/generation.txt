@@ -1,0 +1,5 @@
+digs=0 plans=1 labels=174 redCleared=0 A19=-9999 A20=-9999 ge13=0
+digs=1 plans=61 labels=9292 redCleared=0 A19=-9999 A20=-9999 ge13=0
+digs=2 plans=1830 labels=322109 redCleared=29 A19=-264 A20=-9999 ge13=0
+digs=3 plans=35990 labels=2559477 redCleared=2839 A19=-95 A20=-207 ge13=0
+digs=4 plans=521855 labels=1270936 redCleared=2179 A19=2 A20=-9 ge13=0

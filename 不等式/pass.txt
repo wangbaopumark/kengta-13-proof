@@ -1,0 +1,3 @@
+PASS rows=4161988 local_inequalities=48609798
+covered=19949941 price=22186028 locked=6473798 cut=31
+minimum_loss_at_cut=506 highest_other_unclosed_terminal=2

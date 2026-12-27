@@ -1,0 +1,7 @@
+digs=0 plans=1 labels=174 redCleared=0 A19=-9999 A20=-9999 ge13=0
+digs=1 plans=61 labels=19494 redCleared=1 A19=-374 A20=-9999 ge13=0
+digs=2 plans=1830 labels=840190 redCleared=2689 A19=-184 A20=-222 ge13=0
+digs=3 plans=35990 labels=21564013 redCleared=559794 A19=-90 A20=-81 ge13=0
+score=13 W=1010002000008 K=dc3ff6 H=1071 L=680 A=19 D=15 Q=3
+score=13 W=1010010000008 K=dc3ff6 H=1071 L=680 A=19 D=15 Q=3
+digs=4 plans=521855 labels=247446491 redCleared=27477273 A19=13 A20=-9 ge13=2
