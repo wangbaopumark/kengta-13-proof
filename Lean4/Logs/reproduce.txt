@@ -1,0 +1,15 @@
+phase 0 best 62 live 388371 allocated 441763 cumulative queries 9044939
+thresholds 5919 11317 23545 47576 76897 100853 117307 4957
+phase 2 best -50 live 389229 allocated 442665 cumulative queries 9068997
+selected 332132 detailed 870 best 13 by digs [127 3685 36841 141417 150062]
+tables: 332133 rows, 7572125 checks beyond row 0, 4824826 local, 331571 global, 2415728 indexed
+bytes: rows 12621054 links 9662912
+MATCH rows.dat 12621054 2051a8bb1a8be6eb922f983030daba93b651d15898cc0e7263b96ae4c4250b19
+MATCH links.dat 9662912 5d41088995f7a1116a9dc3ef60c981122b99122f396a04e3113edad573b33936
+candidate successful nodes / arcs: 49 57
+nodes, buckets, requests, max hate: 6710 29 76237 24
+MATCH order.dat 509960 393687a201fc7af87d8e054241efadae74caec9e3bac8327a80d489ec834068e
+MATCH order-links.dat 304948 5dd91bb08a876c118bf5bfbf336ea35cb69887918bae1948a71fdf9fef126ee2
+MATCH Catalog.lean 3526 c27c7217b100130cba3a567502a989d27e8e5298e845d9a88d6aa31e7954db54
+MATCH Examples.lean 20665 483f41278753cbe1731fefe23c0eb2bf1398b80fac3078fa4d050bf5a3e2bbc2
+PASS all requested files reproduced byte for byte

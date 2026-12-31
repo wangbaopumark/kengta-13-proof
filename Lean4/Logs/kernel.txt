@@ -1,0 +1,174 @@
+[    0.1s] Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+[    0.1s] clean build, no cached proof objects
+[    0.6s] Floor OK
+[    1.4s] Combat OK
+[    1.8s] Game OK
+[   14.2s] Terrain OK
+[   14.8s] Envelope OK
+[   15.3s] Steps OK
+[   16.0s] Kings OK
+[   16.9s] Simulation OK
+'Keng.upper' depends on axioms: [propext, Quot.sound]
+[   26.3s] Witness OK
+some 13
+some 13
+'Keng.attainedA' depends on axioms: [propext]
+'Keng.attainedB' depends on axioms: [propext]
+[   27.0s] Requests OK
+'Keng.price_ok' depends on axioms: [propext, Quot.sound]
+[   27.4s] Checker OK
+'Keng.certified' depends on axioms: [propext, Quot.sound]
+[   27.7s] Decode OK
+[   28.0s] Maximum OK
+'Keng.dataImplies' depends on axioms: [propext, Quot.sound]
+[   28.6s] Journal OK
+'Keng.Order.sameScore' depends on axioms: [propext, Quot.sound]
+[   29.1s] Pattern OK
+'Keng.Order.count_orders' does not depend on any axioms
+[   31.8s] Examples OK
+[   38.5s] trace written
+[   92.3s] Fast OK
+Keng.Fast.quick_maximum :
+  score routeA = some 13 ∧ score routeB = some 13 ∧ ∀ (ks : List Nat) (hp : Nat), score ks = some hp → hp ≤ 13
+'Keng.dataImplies' depends on axioms: [propext, Quot.sound]
+'Keng.Fast.quick_maximum' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+[  108.7s] Static OK
+'Keng.Packed.sumFast_eq' depends on axioms: [propext, Quot.sound]
+[  109.1s] Circuit OK
+[  109.5s] WireProof OK
+[  110.0s] GateProof OK
+[  110.4s] AllInputs OK
+'Keng.Packed.verified' depends on axioms: [propext, Quot.sound]
+'Keng.Packed.kernelRule' depends on axioms: [propext, Quot.sound]
+[  110.7s] Packing OK
+[  111.3s] ReadRows OK
+[  121.4s] KernelData OK
+'Keng.Packed.root' depends on axioms: [propext]
+[  124.4s] Shape OK
+'Keng.every_winner' depends on axioms: [propext, Quot.sound]
+[  135.8s] Prizes OK
+'Keng.Optimum.loot' depends on axioms: [propext, Quot.sound]
+[  138.1s] Checkpoint OK
+'Keng.Checkpoint.before' depends on axioms: [propext, Quot.sound]
+[  139.2s] Refund OK
+'Keng.refund_play' depends on axioms: [propext, Quot.sound]
+[  140.3s] Geometry OK
+'Keng.restricted_area' depends on axioms: [propext, Quot.sound]
+[  140.8s] Shortcuts OK
+'Keng.session_iff' depends on axioms: [propext, Quot.sound]
+[  143.7s] Split OK
+'Keng.Checkpoint.split_bill' depends on axioms: [propext, Quot.sound]
+[  144.3s] Middle OK
+'Keng.middle_chosen' depends on axioms: [propext]
+[  144.8s] Progress OK
+'Keng.Order.Tracks.punch' depends on axioms: [propext, Quot.sound]
+[  145.3s] RoyalLog OK
+'Keng.Order.Tracks.blackStep' depends on axioms: [propext, Quot.sound]
+[  145.8s] Options OK
+[  146.7s] Advance OK
+'Keng.Order.Tracks.advance' depends on axioms: [propext, Quot.sound]
+[  147.5s] Boundary OK
+'Keng.Order.noSlack' depends on axioms: [propext, Quot.sound]
+[  148.0s] Guide OK
+'Keng.Order.follow' depends on axioms: [propext, Quot.sound]
+[  148.4s] CheckOrder OK
+'Keng.Order.batch' depends on axioms: [propext, Quot.sound]
+'Keng.Order.certified' depends on axioms: [propext, Quot.sound]
+[  149.3s] Catalog OK
+[  150.2s] OrderData OK
+'Keng.Order.card_zero' depends on axioms: [propext]
+[  150.9s] ExitRule OK
+'Keng.exit_threshold' depends on axioms: [propext, Quot.sound]
+[  171.0s] Recordings OK
+'Keng.Order.examples_at_cut' depends on axioms: [propext, Quot.sound]
+'Keng.Order.recordings_in_list' depends on axioms: [propext]
+[  180.3s] Tests OK
+'Keng.Tests.wrong_price' depends on axioms: [propext]
+'Keng.Tests.wrong_reference' depends on axioms: [propext]
+'Keng.Tests.missing_order' depends on axioms: [propext]
+'Keng.Tests.invalid_inputs' depends on axioms: [propext]
+[  316.8s] Realize OK
+'Keng.Order.realized' depends on axioms: [propext, Quot.sound]
+[  316.9s] kernel 332133 rows, 163 modules, 12 workers, slice 128
+[  351.1s] kernel 1/163 Part010240 OK
+[  352.8s] kernel 4/163 Part014336 OK
+[  353.7s] kernel 8/163 Part018432 OK
+[  355.5s] kernel 12/163 Part012288 OK
+[  390.2s] kernel 16/163 Part032768 OK
+[  392.6s] kernel 20/163 Part036864 OK
+[  398.4s] kernel 24/163 Part047104 OK
+[  425.5s] kernel 28/163 Part053248 OK
+[  430.0s] kernel 32/163 Part051200 OK
+[  437.1s] kernel 36/163 Part071680 OK
+[  463.7s] kernel 40/163 Part079872 OK
+[  475.4s] kernel 44/163 Part090112 OK
+[  484.7s] kernel 48/163 Part083968 OK
+[  505.6s] kernel 52/163 Part106496 OK
+[  516.8s] kernel 56/163 Part110592 OK
+[  531.3s] kernel 60/163 Part120832 OK
+[  547.8s] kernel 64/163 Part124928 OK
+[  556.7s] kernel 68/163 Part141312 OK
+[  567.8s] kernel 72/163 Part145408 OK
+[  598.5s] kernel 76/163 Part155648 OK
+[  603.5s] kernel 80/163 Part153600 OK
+[  612.5s] kernel 84/163 Part161792 OK
+[  646.4s] kernel 88/163 Part176128 OK
+[  653.7s] kernel 92/163 Part194560 OK
+[  660.6s] kernel 96/163 Part190464 OK
+[  695.8s] kernel 100/163 Part202752 OK
+[  700.1s] kernel 104/163 Part219136 OK
+[  706.4s] kernel 108/163 Part215040 OK
+[  733.8s] kernel 112/163 Part229376 OK
+[  739.3s] kernel 116/163 Part237568 OK
+[  756.8s] kernel 120/163 Part235520 OK
+[  773.6s] kernel 124/163 Part251904 OK
+[  780.1s] kernel 128/163 Part256000 OK
+[  799.8s] kernel 132/163 Part272384 OK
+[  812.1s] kernel 136/163 Part276480 OK
+[  817.8s] kernel 140/163 Part290816 OK
+[  837.0s] kernel 144/163 Part292864 OK
+[  849.4s] kernel 148/163 Part301056 OK
+[  860.2s] kernel 152/163 Part313344 OK
+[  877.7s] kernel 156/163 Part319488 OK
+[  883.0s] kernel 160/163 Part317440 OK
+[  908.2s] kernel 163/163 Part327680 OK
+[  908.7s] Complete OK
+[  908.7s] kernel 6710 rows, 14 modules, 12 workers, slice 48
+[  928.7s] kernel 1/14 Group000000 OK
+[  931.0s] kernel 4/14 Group001536 OK
+[  932.4s] kernel 8/14 Group005632 OK
+[  932.8s] kernel 12/14 Group000512 OK
+[  944.1s] kernel 14/14 Group006144 OK
+[  944.6s] OrderComplete OK
+[  945.3s] Classification OK
+'Keng.Order.order_data' depends on axioms: [propext, Quot.sound]
+'Keng.Order.classify' depends on axioms: [propext, Quot.sound]
+'Keng.Order.iff_listed' depends on axioms: [propext, Quot.sound]
+[  951.5s] Final OK
+Keng.kengta_maximum :
+  score routeA = some 13 ∧ score routeB = some 13 ∧ ∀ (ks : List Nat) (hp : Nat), score ks = some hp → hp ≤ 13
+'Keng.score_with_shortcuts' depends on axioms: [propext, Quot.sound]
+Keng.exactly_28_orders :
+  Order.orders.length = 28 ∧
+    Order.orders.Nodup ∧
+      (Order.orders.all fun w => List.length w == 22) = true ∧
+        ∀ (w : Order.Word), (∃ ks, Order.outcome ks = some (13, w)) ↔ w ∈ Order.orders
+'Keng.Order.examples_at_cut' depends on axioms: [propext, Quot.sound]
+'Keng.Order.recordings_in_list' depends on axioms: [propext]
+'Keng.Order.order_data' depends on axioms: [propext, Quot.sound]
+'Keng.Order.realized' depends on axioms: [propext, Quot.sound]
+'Keng.split_cost' depends on axioms: [propext, Quot.sound]
+'Keng.only_score' depends on axioms: [propext, Quot.sound]
+'Keng.mandatory_boundary' depends on axioms: [propext, Quot.sound]
+'Keng.forced_split' depends on axioms: [propext, Quot.sound]
+'Keng.exactly_28_orders' depends on axioms: [propext, Quot.sound]
+'Keng.every_clear' depends on axioms: [propext, Quot.sound]
+'Keng.equality_case' depends on axioms: [propext, Quot.sound]
+'Keng.exact_pickups' depends on axioms: [propext, Quot.sound]
+'Keng.prefix_506' depends on axioms: [propext, Quot.sound]
+'Keng.Packed.complete' depends on axioms: [propext, Quot.sound]
+'Keng.kengta_maximum' depends on axioms: [propext, Quot.sound]
+'Keng.no_fourteen' depends on axioms: [propext, Quot.sound]
+'Keng.maximum_characterization' depends on axioms: [propext, Quot.sound]
+[  951.5s] audited 18 theorems in Final
+[  951.5s] ALL REQUESTED CHECKS PASSED

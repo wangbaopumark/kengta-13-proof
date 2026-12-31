@@ -1,0 +1,3 @@
+# The two generated modules are reproduced byte for byte, including CRLF.
+Catalog.lean whitespace=trailing-space,cr-at-eol linguist-generated=true
+Examples.lean whitespace=trailing-space,cr-at-eol linguist-generated=true

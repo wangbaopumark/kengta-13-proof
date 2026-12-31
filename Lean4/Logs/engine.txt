@@ -1,0 +1,33 @@
+PASS MT0 / 169 cells, 26 enemies, exit event, two original command lists and 28 generated recordings
+PASS 424424 original getDamageInfo evaluations vs Lean (including blocked attacks)
+PASS replay A 363 commands, 364 states, HP 13
+PASS replay B 331 commands, 332 states, HP 13
+PASS replay 1 325 commands, 326 states, HP 13
+PASS replay 2 325 commands, 326 states, HP 13
+PASS replay 3 313 commands, 314 states, HP 13
+PASS replay 4 313 commands, 314 states, HP 13
+PASS replay 5 358 commands, 359 states, HP 13
+PASS replay 6 358 commands, 359 states, HP 13
+PASS replay 7 346 commands, 347 states, HP 13
+PASS replay 8 346 commands, 347 states, HP 13
+PASS replay 9 317 commands, 318 states, HP 13
+PASS replay 10 317 commands, 318 states, HP 13
+PASS replay 11 305 commands, 306 states, HP 13
+PASS replay 12 305 commands, 306 states, HP 13
+PASS replay 13 350 commands, 351 states, HP 13
+PASS replay 14 350 commands, 351 states, HP 13
+PASS replay 15 338 commands, 339 states, HP 13
+PASS replay 16 338 commands, 339 states, HP 13
+PASS replay 17 310 commands, 311 states, HP 13
+PASS replay 18 310 commands, 311 states, HP 13
+PASS replay 19 298 commands, 299 states, HP 13
+PASS replay 20 298 commands, 299 states, HP 13
+PASS replay 21 342 commands, 343 states, HP 13
+PASS replay 22 342 commands, 343 states, HP 13
+PASS replay 23 330 commands, 331 states, HP 13
+PASS replay 24 330 commands, 331 states, HP 13
+PASS replay 25 309 commands, 310 states, HP 13
+PASS replay 26 309 commands, 310 states, HP 13
+PASS replay 27 297 commands, 298 states, HP 13
+PASS replay 28 297 commands, 298 states, HP 13
+PASS all original-engine comparisons, 30 replays, 9800 states
